@@ -2,10 +2,13 @@
 
 Aplicativo web de delivery white-label em português do Brasil (Loja do Cliente + Painel do Lojista + Onboarding), construído com **React 19**, **TypeScript**, **Vite 8** e **Tailwind CSS v4**.
 
-## Como rodar localmente
+## Como abrir ou rodar
 
-### Pré-requisitos
-- Node.js 18+ e npm
+### Abrir direto no navegador (sem instalar nada)
+Abra o arquivo **`docs/index.html`** diretamente no navegador, ou publique no GitHub Pages escolhendo **Settings → Pages → Branch: `main` → Folder: `/docs`**.
+
+### Rodar em modo desenvolvimento (Vite)
+- Pré-requisitos: Node.js 18+ e npm
 
 ### Instalação e execução
 
